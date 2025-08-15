@@ -1,0 +1,75 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #3E3F29;
+}
+
+.container{
+    max-width: 400px;
+    background: #BCA88D;
+    padding: 20px;
+    margin: 50px auto;
+    border-radius: 8px;
+
+}
+
+h1 {
+  text-align: center;
+}
+
+.input-section {
+  display: flex;
+  gap: 10px;
+}
+
+#taskInput {
+  flex: 1;
+  padding: 10px;
+}
+
+#addTaskBtn {
+  padding: 10px 15px;
+  background: #7D8D86;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+#addTaskBtn:hover {
+  background: #252927;
+}
+
+
+
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  background: #f9f9f9;
+  margin: 8px 0;
+  padding: 10px;
+  border-radius: 5px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+li.completed {
+  text-decoration: line-through;
+  color: gray;
+}
+
+button.delete-btn {
+  background: #dc3545;
+  color: white;
+  border: none;
+  padding: 5px 10px;
+  cursor: pointer;
+}
+
+button.delete-btn:hover {
+  background: #c82333;
+}
+
